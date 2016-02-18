@@ -5,5 +5,6 @@ February / March 2016.
 # Create a git hub repository
 Go to https://github.com/
 Register, and sign in. 
-Create your first repo. Naming of the repository should be: rws2016_<f><lastname>
+Create your first repo. Naming of the repository should be: 
+    rws2016_<f><lastname>
 if you are called <firstname> <lastname>. In my case, Miguel Oliveira, I create the repo rws2015_moliveira.
