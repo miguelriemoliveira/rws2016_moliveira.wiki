@@ -179,7 +179,7 @@ int main()
 ```cpp
 
 class Player 
-// ... 
+// ... (hidden for better visualization)
 
 //Class myPlayer extends class Player
 class myPlayer: public Player
