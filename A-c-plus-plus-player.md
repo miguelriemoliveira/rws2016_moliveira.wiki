@@ -9,12 +9,12 @@ Some interesting links:
 
 We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
 
-#include <iostream>
+`#include <iostream>`
 
-int main()
-{
-    std::cout << "Hello world" << std::endl;                                                            
-}
+`int main()`
+`{`
+    `std::cout << "Hello world" << std::endl;                                                            `
+`}`
 
 
 
