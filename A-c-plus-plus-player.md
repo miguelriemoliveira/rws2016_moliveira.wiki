@@ -27,7 +27,7 @@ and paste the following inside the file:
     }
 ```
 
-Compiling with _catkin_make_ and executing with _rosrun_
+Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
 
 # Classes, constructor and public atributes
 
