@@ -9,6 +9,13 @@ Some interesting links:
 
 We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
 
+first lets create a file:
+
+    cd ~/catkin_ws/src/rws2016/rws2016_moliveira/player_moliveira/src
+    touch player_moliveira_node.cpp
+
+and paste the following inside the file:
+
     #include <iostream>
     
     int main()
@@ -18,7 +25,7 @@ We will use c++ functionalities to create code for our game. Later on we will pl
         return 1;                                                      
     }
 
-
+Compiling with _catkin_make_ and executing with _rosrun_
 
 # Namespaces
 
