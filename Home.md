@@ -2,6 +2,10 @@ Instructions for the Ros Workshop 2016.
 Miguel Oliveira, Vitor Santos.
 February / March 2016.
 
+In this workshop each participant will develop his own software module. Each module represents a player which will play according to the code written by the participant.
+
+Check here for a description of the game 
+
 You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Prerequisites) completed.
 
 # Create a folder for the workshop
