@@ -236,5 +236,6 @@ int main()
 }
 ```
 
-# **std** and **boost** libraries
+# std and boost libraries (and templates)
 
+A class team should contain a list of players.
