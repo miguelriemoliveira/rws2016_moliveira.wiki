@@ -31,7 +31,7 @@ Compiling with _catkin_make_ and executing with _rosrun_
 
 Create a class _Player_, with a constructor which receives as argument an _std::string_.
 
-```
+```cpp
 #include <iostream>                                                                                     
 
 class Player
