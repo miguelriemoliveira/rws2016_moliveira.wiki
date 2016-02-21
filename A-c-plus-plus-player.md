@@ -32,7 +32,7 @@ Compiling with _catkin_make_ and executing with _rosrun_
 Create a class _Player_, with a constructor which receives as argument an _std::string_.
 
    #include <iostream>                                                                                     
-
+   
    class Player
    {
        public:
@@ -45,16 +45,15 @@ Create a class _Player_, with a constructor which receives as argument an _std::
        std::string name;
    };
    
-int main()
-{
+   int main()
+   {
+    
+      std::string player_name = "moliveira";
+      //Creating an instance of class Player
+      Player player(player_name);
 
-    std::string player_name = "moliveira";
-    //Creating an instance of class Player
-    Player player(player_name);
-
-    std::cout << "Created an instance of class player with public name " << player.name << std::endl;
-}
-
+      std::cout << "Created an instance of class player with public name " << player.name << std::endl;
+   }
 
 # Namespaces
 
