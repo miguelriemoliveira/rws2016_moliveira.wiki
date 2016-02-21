@@ -16,3 +16,11 @@ To install, follow [these](http://wiki.ros.org/indigo/Installation/Ubuntu) instr
 Follow the instructions from [here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
     
+# Complete ROS tutorials (only for the second class)
+
+ROS tutorials 1 through 16 from [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials) should be
+completed.
+
+Use the catkin (and not rosbuild) to build your packages
+
+You can skip the python tutorials
