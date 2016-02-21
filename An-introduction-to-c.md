@@ -7,7 +7,7 @@ Some interesting links:
 
 [https://class.coursera.org/cplusplus4c-002/lecture](https://class.coursera.org/cplusplus4c-002/lecture)
 
-We will use c++ functionalities to create code for our game (later on we will plug in the ROS stuff).
+We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
 
 # Namespaces
 
