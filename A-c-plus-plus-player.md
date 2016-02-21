@@ -111,7 +111,7 @@ int main()
 
 ```
 
-## Function overload, and default values
+## Function overload and function argument default values
 
 ```cpp
 #include <iostream>
