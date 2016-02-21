@@ -10,6 +10,7 @@ In you catkin workspace, create a folder which will contain all the code for the
 
     cd ~/catkin_ws/src
     
+
     mkdir rws2016
 
 # Create a git hub repository
