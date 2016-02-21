@@ -205,6 +205,33 @@ int main()
 
 # Namespaces
 
-# Function overload
+We can use namespaces to group functions, classes, variables, etc under a common name.
 
-Can also have operator overload (we will not go into that)
+For example, all opencv stuff is under the namespace _cv::_
+
+In the following code, we created our own namespace. In addition, we are using a _shortcut_ to the namespace _std_
+
+```cpp
+
+#include <iostream>
+
+using namespace std;                                                                                    
+
+namespace rws2016_moliveira
+{
+
+class Player /*hidden for better visualization*/
+
+//Class myPlayer extends class Player
+class myPlayer: public Player /*hidden for better visualization*/
+
+} //end of namespace rws2016_moliveira
+                                                                                                        
+int main()
+{
+    //Creating an instance of class Player
+    rws2016_moliveira::myPlayer my_player("moliveira","green");
+    cout << "my_player.name is " << my_player.name << endl;
+    cout << "team is " << my_player.getTeamName() << endl;                                              
+}
+```
