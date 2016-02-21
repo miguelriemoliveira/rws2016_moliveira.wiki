@@ -17,14 +17,13 @@ first lets create a file:
 and paste the following inside the file:
 
 ```cpp
-    #include <iostream>
+#include <iostream>
     
-    int main()
-    {
-        std::cout << "Hello world" << std::endl;   
-        
-        return 1;                                                      
-    }
+int main()
+{
+    std::cout << "Hello world" << std::endl;           
+    return 1;                                                      
+}
 ```
 
 Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
