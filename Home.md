@@ -8,10 +8,7 @@ You must first make sure you have all the [prerequisites](https://github.com/mig
 
 In you catkin workspace, create a folder which will contain all the code for the workshop
 
-    cd ~/catkin_ws/src
-    
-
-    mkdir rws2016
+    mkdir ~/catkin_ws/src/rws2016
 
 # Create a git hub repository
 Go to
