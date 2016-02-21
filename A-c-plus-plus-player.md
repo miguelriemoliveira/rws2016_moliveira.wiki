@@ -12,8 +12,11 @@ We will use c++ functionalities to create code for our game. Later on we will pl
 `#include <iostream>`
 
 `int main()`
+
 `{`
-    `std::cout << "Hello world" << std::endl;                                                            `
+
+    `std::cout << "Hello world" << std::endl;   
+                                                         `
 `}`
 
 
