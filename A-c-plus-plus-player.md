@@ -36,15 +36,15 @@ Create a class _Player_, with a constructor which receives as argument an _std::
    class Player
    {
        public:
-
+       
        Player(std::string name)
        {
            this->name = name;
        }
-
+       
        std::string name;
    };
-
+   
 int main()
 {
 
