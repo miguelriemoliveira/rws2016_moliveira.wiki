@@ -27,6 +27,35 @@ and paste the following inside the file:
 
 Compiling with _catkin_make_ and executing with _rosrun_
 
+# Classes, constructor and public atributes
+
+Create a class _Player_, with a constructor which receives as argument an _std::string_.
+
+   #include <iostream>                                                                                     
+
+   class Player
+   {
+       public:
+
+       Player(std::string name)
+       {
+           this->name = name;
+       }
+
+       std::string name;
+   };
+
+int main()
+{
+
+    std::string player_name = "moliveira";
+    //Creating an instance of class Player
+    Player player(player_name);
+
+    std::cout << "Created an instance of class player with public name " << player.name << std::endl;
+}
+
+
 # Namespaces
 
 # Function overload
