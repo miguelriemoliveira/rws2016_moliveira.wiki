@@ -32,7 +32,7 @@ Now you can clone the repo (check in your github page the url of your repo)
     cd ~/catkin_ws/src/rws2016/rws2016_moliveira
     catkin_create_pkg player_moliveira std_msgs rospy roscpp
 
-pakcage name should be rws2016_<f><lastname>, if you are called **f**irstname **lastname**. _std_msgs rospy roscpp_ are other ros packages from which our package depends. Other may be added later, but its better to always put these from the start.
+pakcage name should be rws2016_flastname, if you are called **f**irstname **lastname**. _std_msgs rospy roscpp_ are other ros packages from which our package depends. Other may be added later, but its better to always put these from the start.
 
 # Sync your git repo
 
