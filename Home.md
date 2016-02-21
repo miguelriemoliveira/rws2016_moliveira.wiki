@@ -41,17 +41,17 @@ Now that we have created a new ros package inside the repo, we should synchroniz
     cd ~/catkin_ws/src/rws2016/player_moliveira
     git status
 
-mike@T1700:~/catkin_ws/src/rws2016/rws2016_moliveira$ git status
-On branch master
-Your branch is up-to-date with 'origin/master'.
+`mike@T1700:~/catkin_ws/src/rws2016/rws2016_moliveira$ git status`
+`On branch master`
+`Your branch is up-to-date with 'origin/master'.`
 
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
+`Untracked files:`
+  `(use "git add <file>..." to include in what will be committed)`
 
-	player_moliveira/
+	`player_moliveira/`
 
-nothing added to commit but untracked files present (use "git add" to track)
-mike@T1700:~/catkin_ws/src/rws2016/rws2016_moliveira$
+`nothing added to commit but untracked files present (use "git add" to track)`
+`mike@T1700:~/catkin_ws/src/rws2016/rws2016_moliveira$`
 
     git add player_moliveira
 
