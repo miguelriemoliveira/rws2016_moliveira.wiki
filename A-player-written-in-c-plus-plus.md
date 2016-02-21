@@ -239,3 +239,69 @@ int main()
 # std and boost libraries (and templates)
 
 A class team should contain a list of players.
+
+```cpp
+
+#include <iostream>
+#include <vector>
+#include <boost/shared_ptr.hpp>
+
+using namespace std;                                                                                    
+
+namespace rws2016_moliveira
+{
+
+class Player /*hidden for better visualization*/
+
+//Class myPlayer extends class Player
+class myPlayer: public Player /*hidden for better visualization*/
+
+class Team
+{
+    public: 
+
+    //Team constructor
+    Team(string team, vector<string> player_names)
+    {
+       name = team; 
+
+       //Cycle all player names, and create a class player for each
+       for (size_t i=0; i < player_names.size(); ++i)
+       {
+           //Why? Copy constructable ...
+           boost::shared_ptr<Player> p(new Player(player_names[i]));
+           p->setTeamName(name);
+           players.push_back(p);
+       }
+    
+    }
+
+    void printTeamInfo(void)
+    {
+        cout << "Team " << name << " has the following players:" << endl;
+
+        for (size_t i=0; i < players.size(); ++i)
+            cout << players[i]->name << endl;
+    }
+    
+    string name;
+    vector<boost::shared_ptr<Player> > players;
+};  
+
+} //end of namespace rws2016_moliveira
+
+int main()
+{
+    //Creating an instance of class Player
+    vector<string> players;
+    players.push_back("moliveira");
+    players.push_back("vsantos");
+    players.push_back("pdias");
+
+    cout << "here" << endl;
+    rws2016_moliveira::Team team("green", players);
+    cout << "here" << endl;
+    team.printTeamInfo();
+} 
+    
+```
