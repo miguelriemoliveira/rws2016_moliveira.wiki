@@ -16,6 +16,7 @@ first lets create a file:
 
 and paste the following inside the file:
 
+```cpp
     #include <iostream>
     
     int main()
@@ -24,6 +25,7 @@ and paste the following inside the file:
         
         return 1;                                                      
     }
+```
 
 Compiling with _catkin_make_ and executing with _rosrun_
 
