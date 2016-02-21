@@ -22,11 +22,11 @@ and sign in. Create your first repository, naming of the repository should be:
 if you are called **f**irstname **lastname**. 
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
 
-Now you can clone the repo
+Now you can clone the repo (check in your github page the url of your repo)
    
     cd ~/catkin_ws/src/rws2016
     git clone https://github.com/miguelriemoliveira/rws2016_moliveira.git
 
-# Create a ROS package
+# Create a ROS package inside the repo
 
 
