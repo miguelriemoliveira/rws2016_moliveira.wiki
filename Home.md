@@ -45,6 +45,4 @@ Now that we have created a new ros package inside the repo, we should synchroniz
     git commit -m "Added a ros package"
     git push
 
-
-
     
