@@ -31,29 +31,34 @@ Compiling with _catkin_make_ and executing with _rosrun_
 
 Create a class _Player_, with a constructor which receives as argument an _std::string_.
 
-   #include <iostream>                                                                                     
-   
-   class Player
-   {
-       public:
-       
-       Player(std::string name)
-       {
-           this->name = name;
-       }
-       
-       std::string name;
-   };
-   
-   int main()
-   {
-    
-      std::string player_name = "moliveira";
-      //Creating an instance of class Player
-      Player player(player_name);
+<pre style='color:#000000;background:#ffffff;'><span style='color:#004a43; '>#</span><span style='color:#004a43; '>include </span><span style='color:#800000; '>&lt;</span><span style='color:#40015a; '>iostream</span><span style='color:#800000; '>></span><span style='color:#004a43; '>                                                                                     </span>
 
-      std::cout << "Created an instance of class player with public name " << player.name << std::endl;
-   }
+<span style='color:#800000; font-weight:bold; '>class</span> Player
+<span style='color:#800080; '>{</span>
+<span style='color:#e34adc; '>&#xa0;&#xa0;&#xa0;&#xa0;</span><span style='color:#800000; font-weight:bold; '>public</span><span style='color:#e34adc; '>:</span>
+
+    Player<span style='color:#808030; '>(</span><span style='color:#666616; '>std</span><span style='color:#800080; '>::</span><span style='color:#603000; '>string</span> name<span style='color:#808030; '>)</span>
+    <span style='color:#800080; '>{</span>
+        <span style='color:#800000; font-weight:bold; '>this</span><span style='color:#808030; '>-</span><span style='color:#808030; '>></span>name <span style='color:#808030; '>=</span> name<span style='color:#800080; '>;</span>
+    <span style='color:#800080; '>}</span>
+
+
+    <span style='color:#666616; '>std</span><span style='color:#800080; '>::</span><span style='color:#603000; '>string</span> name<span style='color:#800080; '>;</span>
+
+<span style='color:#e34adc; '>&#xa0;&#xa0;&#xa0;&#xa0;</span><span style='color:#800000; font-weight:bold; '>private</span><span style='color:#e34adc; '>:</span>
+
+<span style='color:#800080; '>}</span><span style='color:#800080; '>;</span>
+
+<span style='color:#800000; font-weight:bold; '>int</span> <span style='color:#400000; '>main</span><span style='color:#808030; '>(</span><span style='color:#808030; '>)</span>
+<span style='color:#800080; '>{</span>
+
+    <span style='color:#666616; '>std</span><span style='color:#800080; '>::</span><span style='color:#603000; '>string</span> player_name <span style='color:#808030; '>=</span> <span style='color:#800000; '>"</span><span style='color:#0000e6; '>moliveira</span><span style='color:#800000; '>"</span><span style='color:#800080; '>;</span>
+    <span style='color:#696969; '>//Creating an instance of class Player</span>
+    Player player<span style='color:#808030; '>(</span>player_name<span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+
+    <span style='color:#666616; '>std</span><span style='color:#800080; '>::</span><span style='color:#603000; '>cout</span> <span style='color:#808030; '>&lt;</span><span style='color:#808030; '>&lt;</span> <span style='color:#800000; '>"</span><span style='color:#0000e6; '>Created an instance of class player with public name </span><span style='color:#800000; '>"</span> <span style='color:#808030; '>&lt;</span><span style='color:#808030; '>&lt;</span> player<span style='color:#808030; '>.</span>name <span style='color:#808030; '>&lt;</span><span style='color:#808030; '>&lt;</span> <span style='color:#666616; '>std</span><span style='color:#800080; '>::</span><span style='color:#603000; '>endl</span><span style='color:#800080; '>;</span>
+<span style='color:#800080; '>}</span>
+</pre>
 
 # Namespaces
 
