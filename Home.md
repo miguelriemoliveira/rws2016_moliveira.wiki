@@ -23,8 +23,9 @@ if you are called **f**irstname **lastname**.
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
 
 Now you can clone the repo
-
-    git clone 
+   
+    cd ~/catkin_ws/src/rws2016
+    git clone https://github.com/miguelriemoliveira/rws2016_moliveira.git
 
 # Create a ROS package
 
