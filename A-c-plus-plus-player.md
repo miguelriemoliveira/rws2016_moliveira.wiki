@@ -174,6 +174,34 @@ int main()
 }
 ```
 
+# Class inheritance, passing arguments to superclass constructor
+
+```cpp
+
+class Player 
+// ... 
+
+//Class myPlayer extends class Player
+class myPlayer: public Player
+{
+    public: 
+                                                                                                        
+    myPlayer(std::string name, std::string team): Player(name)
+    {
+        setTeamName(team);
+    }
+};
+
+int main()
+{
+    //Creating an instance of class Player
+    myPlayer my_player("moliveira","green");
+    std::cout << "my_player.name is " << my_player.name << std::endl;
+    std::cout << "team is " << my_player.getTeamName() << std::endl;
+}
+
+
+```
 
 # Namespaces
 
