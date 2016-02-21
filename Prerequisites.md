@@ -1,5 +1,7 @@
 # Create an account on github
 
+If you already have an account skip this step.
+
     https://github.com/
 
 # Install ROS 
