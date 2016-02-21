@@ -4,9 +4,9 @@ Instructions for the Ros Workshop 2016.
 Miguel Oliveira, Vitor Santos.
 February / March 2016.
 
-In this workshop each participant will develop his own software module. Each module represents a player which will play according to the code written by the participant.
+In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
-Check [here](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Game-descritpion) for a description of the game 
+The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Game-descritpion) for a description of the game 
 
 # What we will learn to use from ROS
 
