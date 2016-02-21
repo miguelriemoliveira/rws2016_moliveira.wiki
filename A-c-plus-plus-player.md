@@ -13,7 +13,9 @@ We will use c++ functionalities to create code for our game. Later on we will pl
     
     int main()
     {
-        std::cout << "Hello world" << std::endl;                                                            
+        std::cout << "Hello world" << std::endl;   
+        
+        return 1;                                                      
     }
 
 
