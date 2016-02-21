@@ -76,7 +76,7 @@ class Player
     Player(std::string name) { this->name = name;}
 
     //Set team name, if given a correct team name (accessor)
-    int setTeam(std::string team)
+    int setTeamName(std::string team)
     {
         if (team=="red" || team=="green" || team=="blue")
         {
@@ -103,7 +103,7 @@ int main()
 {
     //Creating an instance of class Player
     Player player("moliveira");
-    player.setTeam("red");
+    player.setTeamName("red");
                                                                                                         
     std::cout << "player.name is " << player.name << std::endl;
     std::cout << "team is " << player.getTeam() << std::endl;
@@ -123,23 +123,23 @@ class Player
     //Constructor with the same name as the class
     Player(std::string name) { this->name = name;}
 
-    int setTeam(int team_index = 0 /*default value*/)
+    int setTeamName(int team_index = 0 /*default value*/)
     {
         switch (team_index)
         {
             case 0: 
-                return setTeam("green"); break;
+                return setTeamName("green"); break;
             case 1: 
-                return setTeam("green"); break;
+                return setTeamName("green"); break;
             case 2: 
-                return setTeam("blue");  break;
+                return setTeamName("blue");  break;
             default: 
                 std::cout << "wrong team index given. Cannot set team" << std::endl; break;
         }
     }
 
     //Set team name, if given a correct team name (accessor)
-    int setTeam(std::string team)
+    int setTeamName(std::string team)
     {
         if (team=="red" || team=="green" || team=="blue")
         {
@@ -154,7 +154,7 @@ class Player
     }
 
     //Gets team name (accessor)
-    std::string getTeam(void) {return team;}
+    std::string getTeamName(void) {return team;}
     
     std::string name; //A public atribute
 
@@ -166,9 +166,11 @@ int main()
 {
     //Creating an instance of class Player
     Player player("moliveira");
-    player.setTeam("red");
-    player.setTeam(2);
+    player.setTeamName("red");
+    player.setTeamName(2);
     std::cout << "player.name is " << player.name << std::endl;
+    std::cout << "team is " << player.getTeamName() << std::endl;
+
 }
 ```
 
