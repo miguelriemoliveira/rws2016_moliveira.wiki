@@ -14,8 +14,9 @@ register, and sign in. Create your first repository, naming of the repository sh
 if you are called **f**irstname **lastname**. 
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
 
-# Install ROS (should have been done prior to this class)
+# Install ROS 
 
+NOTE: you should have been done this before going to the class, because it might take some time.
 Recommended versions: ROS Indigo, Ubuntu 14.04.
 
 To install, follow instructions from:
