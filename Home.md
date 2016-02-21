@@ -2,7 +2,9 @@ Instructions for the Ros Workshop 2016.
 Miguel Oliveira, Vitor Santos.
 February / March 2016.
 
-Prerequisites:
+You must first make sure you have all the prerequisites completed.
+
+
 
 
 # Create a git hub repository
