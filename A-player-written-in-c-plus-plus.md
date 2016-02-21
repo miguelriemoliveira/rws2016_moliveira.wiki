@@ -236,7 +236,7 @@ int main()
 }
 ```
 
-# std and boost libraries (and templates)
+# _std::vector_, _boost::shared_ptr_ and references
 
 A class team should contain a list of players.
 
