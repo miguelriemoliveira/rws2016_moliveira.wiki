@@ -4,26 +4,26 @@ February / March 2016.
 
 You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Prerequisites) completed.
 
+# Create a folder for the workshop
 
+In you catkin workspace, create a folder which will contain all the code for the workshop
 
+    cd ~/catkin_ws/src
+    
+    mkdir rws2016
 
 # Create a git hub repository
 Go to
 
     https://github.com/
 
-register, and sign in. Create your first repository, naming of the repository should be: 
+and sign in. Create your first repository, naming of the repository should be: 
 
     rws2016_<f><lastname>
 
 if you are called **f**irstname **lastname**. 
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
 
-# Install ROS 
+# Create a ROS package
 
-NOTE: you should have been done this before going to the class, because it might take some time.
-Recommended versions: ROS Indigo, Ubuntu 14.04.
 
-To install, follow instructions from:
-
-    http://wiki.ros.org/indigo/Installation/Ubuntu
