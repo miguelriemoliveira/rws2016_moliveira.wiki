@@ -10,7 +10,7 @@ In you catkin workspace, create a folder which will contain all the code for the
 
     mkdir ~/catkin_ws/src/rws2016
 
-# Create a git hub repository
+# Create a git hub repository and clone
 Go to
 
     https://github.com/
@@ -21,6 +21,10 @@ and sign in. Create your first repository, naming of the repository should be:
 
 if you are called **f**irstname **lastname**. 
 In my case, Miguel Oliveira, I created the repository rws2016_moliveira.
+
+Now you can clone the repo
+
+    git clone 
 
 # Create a ROS package
 
