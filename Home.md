@@ -2,7 +2,7 @@ Instructions for the Ros Workshop 2016.
 Miguel Oliveira, Vitor Santos.
 February / March 2016.
 
-You must first make sure you have all the prerequisites completed.
+You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Prerequisites) completed.
 
 
 
