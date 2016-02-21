@@ -298,9 +298,7 @@ int main()
     players.push_back("vsantos");
     players.push_back("pdias");
 
-    cout << "here" << endl;
     rws2016_moliveira::Team team("green", players);
-    cout << "here" << endl;
     team.printTeamInfo();
 } 
     
