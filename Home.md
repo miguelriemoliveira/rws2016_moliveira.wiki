@@ -64,7 +64,7 @@ pakcage name should be rws2016_flastname, if you are called **f**irstname **last
 
 Now that we have created a new ros package inside the repo, we should synchronize our local copy of the repo with the master version.
 
-    cd ~/catkin_ws/src/rws2016/player_moliveira
+    cd ~/catkin_ws/src/rws2016/rws2016_moliveira
     git status
     git add player_moliveira
     git status
