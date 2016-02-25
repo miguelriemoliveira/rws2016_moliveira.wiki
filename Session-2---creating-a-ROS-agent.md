@@ -164,4 +164,8 @@ Note: use your name to define a local reference frame (e.g. _/moliveira_), and t
 
 Assume that at each iteration, the pose should be incremented 0.1 in x and y, and 0.01 in theta.
 
-# Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
+# Subscribe to _Animal_ message 
+
+Create custom message in rws2016_msgs package (only one, you do not need to do this)
+
+Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
