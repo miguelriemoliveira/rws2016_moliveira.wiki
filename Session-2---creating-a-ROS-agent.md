@@ -84,12 +84,12 @@ namespace rws2016_moliveira
         private:
             string team;
             tf::StampedTransform t; //The position of the player
-            tf::TransformListener listener;
+            tf::TransformListener listener; //gets transforms from the system
     };
 
     //Class MyPlayer extends class Player
-    class MyPlayer: public Player //Hidden for better visualization
-    class Team  //Hidden for better visualization
+    class MyPlayer: public Player ///Hidden for better visualization
+    class Team  ///Hidden for better visualization
 
 } //end of namespace rws2016_moliveira
 
