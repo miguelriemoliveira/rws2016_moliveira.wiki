@@ -6,7 +6,7 @@ First of all, make sure you completed the tutorials in the [prerequisites](https
 
 Add you repository to the [list of players](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/List-of-players-and-teams), and pick a team. You should be able to edit the wiki so go ahead and add your player.
 
-# Moving your player around
+# Moving your player around (the c way)
 
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B)) extend the class MyPlayer with a method called **move**, which broadcasts a transform with the new position of the player.
 
