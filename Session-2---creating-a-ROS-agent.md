@@ -119,7 +119,9 @@ int main(int argc, char** argv)
     ros::Rate loop_rate(10);
     while (ros::ok())
     {
-        my_player.getPosition();
+        //Test the get pose method                                                                                     
+        tf::StampedTransform t = my_player.getPose();
+        cout << "x = " << t.getOrigin().x() << " y = " << t.getOrigin().y() << endl;
 
         ros::spinOnce();
         loop_rate.sleep();
