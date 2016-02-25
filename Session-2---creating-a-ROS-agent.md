@@ -169,3 +169,13 @@ Assume that at each iteration, the pose should be incremented 0.1 in x and y, an
 Create custom message in rws2016_msgs package (only one, you do not need to do this)
 
 Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
+
+# Hunters and Preys
+
+Add a my_team, hunter_team, and prey_team to the Class my_player
+
+Create a method that computes the distance and angle to each player in the hunters/preys teams.
+
+# Start hunting ... or running away?
+
+Using the information of distance and angle, make an (intelligent) decision for the next movement.
