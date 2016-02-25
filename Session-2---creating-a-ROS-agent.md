@@ -90,8 +90,6 @@ namespace rws2016_moliveira
                     ROS_ERROR("%s",ex.what());
                     ros::Duration(1.0).sleep();
                 }
-
-                return t;
             }
 
             string name; //A public atribute
