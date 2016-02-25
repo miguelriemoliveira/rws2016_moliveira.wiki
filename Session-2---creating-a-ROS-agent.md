@@ -160,6 +160,8 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
 
+Assume that at each iteration, the pose should be incremented 0.1 in x and y, and 0.01 in theta.
+
 ```cpp
                                                                          
 ```
