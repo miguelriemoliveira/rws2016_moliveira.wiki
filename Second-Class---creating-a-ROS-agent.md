@@ -1,1 +1,1 @@
-# First of all, make sure you completed the tutorials in the prerequisites
+First of all, make sure you completed the tutorials in the prerequisites 
