@@ -154,7 +154,9 @@ target_link_libraries(player_moliveira_node
 )
 ```
 
-# Moving my_player around
+# Moving my_player around 
+
+**From now on, no more code to copy paste ...**
 
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B)) extend the class MyPlayer with a method called **move**, which broadcasts a transform with the new position of the player.
 
@@ -162,7 +164,4 @@ Note: use your name to define a local reference frame (e.g. _/moliveira_), and t
 
 Assume that at each iteration, the pose should be incremented 0.1 in x and y, and 0.01 in theta.
 
-```cpp
-                                                                         
-```
-
+# Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
