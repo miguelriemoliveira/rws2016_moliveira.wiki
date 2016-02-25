@@ -11,3 +11,11 @@ Add you repository to the [list of players](https://github.com/miguelriemoliveir
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B)) extend the class MyPlayer with a method called **move**, which broadcasts a transform with the new position of the player.
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
+
+You must add the following lines to your CMakeLists.txt file
+
+```cmake
+target_link_libraries(player_moliveira_node
+  ${catkin_LIBRARIES}
+)
+```
