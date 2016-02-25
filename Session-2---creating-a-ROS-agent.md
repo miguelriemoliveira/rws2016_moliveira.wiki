@@ -6,10 +6,10 @@ First of all, make sure you completed the tutorials in the [prerequisites](https
 
 Add you repository to the [list of players](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/List-of-players-and-teams), and pick a team. You should be able to edit the wiki so go ahead and add your player.
 
-# Getting the position of a player
+# Getting the pose of a player
 
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20listener%20(C%2B%2B))
-we must extend the class player to have an attribute with the position of the player and a method to read that position.
+we must extend the class player to have an attribute with the pose of the player and a method to read that position.
 
 ```cpp
 #include <iostream>
@@ -83,7 +83,7 @@ namespace rws2016_moliveira
 
         private:
             string team;
-            tf::StampedTransform t; //The position of the player
+            tf::StampedTransform t; //The pose of the player
             tf::TransformListener listener; //gets transforms from the system
     };
 
