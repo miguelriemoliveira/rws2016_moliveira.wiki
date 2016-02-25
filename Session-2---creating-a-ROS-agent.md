@@ -12,6 +12,40 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
 
+```cpp
+
+    //Class MyPlayer extends class Player
+    class MyPlayer: public Player
+    {   
+        public: 
+
+        tf::TransformBroadcaster br; 
+        tf::Transform t;
+
+        MyPlayer(string name, string team): Player(name)
+        {   
+            setTeamName(team);
+
+            //set initial position
+            t.setOrigin( tf::Vector3(0, 0, 0) );
+            tf::Quaternion q;
+            q.setRPY(0, 0, 0); 
+            t.setRotation(q);
+            tf::Transform transform;
+            br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
+        }   
+
+        int move(double x, double y, double theta)
+        {   
+        //double x0 = t.getOrigin().x(); 
+            
+
+            br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
+            
+        }   
+```
+
+
 You must add / uncomment the following lines to your CMakeLists.txt file
 
 ```cmake
