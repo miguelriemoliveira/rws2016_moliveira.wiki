@@ -12,7 +12,21 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
 
-You must add the following lines to your CMakeLists.txt file
+You must add / uncomment the following lines to your CMakeLists.txt file
+
+```cmake
+find_package(catkin REQUIRED COMPONENTS
+  roscpp
+  rospy
+  std_msgs
+  tf
+)
+
+## System dependencies are found with CMake's conventions
+find_package(Boost REQUIRED COMPONENTS system)
+```
+
+and you must link your node against the catking libraries
 
 ```cmake
 target_link_libraries(player_moliveira_node
