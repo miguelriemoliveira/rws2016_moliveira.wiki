@@ -15,15 +15,14 @@ we must extend the class player to have an attribute with the position of the pl
 #include <iostream>
 #include <vector>
 #include <boost/shared_ptr.hpp>
-
 #include <ros/ros.h>
 #include <tf/transform_listener.h>
+#include <tf/transform_broadcaster.h> 
                                                                                                                        
 using namespace std;
 
 namespace rws2016_moliveira
 {
-
     class Player
     {
         public:
@@ -32,7 +31,6 @@ namespace rws2016_moliveira
             Player(string name)
             {
                 this->name = name;
-
                 ros::Duration(0.5).sleep(); //To allow the listener to hear messages
             }
 
@@ -78,7 +76,6 @@ namespace rws2016_moliveira
                     ROS_ERROR("%s",ex.what());
                     ros::Duration(1.0).sleep();
                 }
-
                 return t;
             }
 
@@ -91,100 +88,32 @@ namespace rws2016_moliveira
     };
 
     //Class MyPlayer extends class Player
-    class MyPlayer: public Player
-    {
-        public: 
-
-            tf::TransformBroadcaster br;
-
-            MyPlayer(string name, string team): Player(name)
-        {
-            setTeamName(team);
-
-            //set initial position
-            //t.setOrigin( tf::Vector3(0, 0, 0) );
-            //tf::Quaternion q;
-            //q.setRPY(0, 0, 0);
-            //t.setRotation(q);
-            //tf::Transform transform;
-            //br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
-        }
-
-            int move(double x, double y, double theta)
-            {
-                //Get the current x,y and theta
-                //Should use a method from the class Player
-                // ... (your code here)
-
-                //Increment position
-                // ... (your code here)
-
-                //br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
-            }             
-
-
-           }                                                                                                          
-
-
-
-    };
-
-    class Team
-    {
-        public: 
-
-            //Team constructor
-            Team(string team, vector<string>& player_names)
-            {
-                name = team; 
-
-                //Cycle all player names, and create a class player for each
-                for (size_t i=0; i < player_names.size(); ++i)
-                {
-                    //Why? Copy constructable ...
-                    boost::shared_ptr<Player> p(new Player(player_names[i]));
-                    p->setTeamName(name);
-                    players.push_back(p);
-                }
-
-            }
-
-            void printTeamInfo(void)
-            {
-                cout << "Team " << name << " has the following players:" << endl;
-
-                for (size_t i=0; i < players.size(); ++i)
-                    cout << players[i]->name << endl;
-            }
-
-            string name;
-            vector<boost::shared_ptr<Player> > players;
-    };
+    class MyPlayer: public Player //Hidden for better visualization
+    class Team  //Hidden for better visualization
 
 } //end of namespace rws2016_moliveira
 
 int main(int argc, char** argv)
 {
+    //initialize ROS stuff
     ros::init(argc, argv, "player_moliveira_node");
     ros::NodeHandle node;
 
     //Creating an instance of class MyPlayer
     rws2016_moliveira::MyPlayer my_player("moliveira", "red");
 
+    //Infinite loop
     ros::Rate loop_rate(10);
-   while (ros::ok())
+    while (ros::ok())
     {
-        my_player.move(0,0,0);
+        my_player.getPosition();
 
         ros::spinOnce();
         loop_rate.sleep();
     }
 
     return 0;
-
-
-}                                                                                                                      
-         
+}
 
 ```
 
