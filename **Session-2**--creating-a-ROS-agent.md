@@ -1,1 +1,0 @@
-First of all, make sure you completed the tutorials in the prerequisites 
