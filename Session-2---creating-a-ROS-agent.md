@@ -9,7 +9,7 @@ Add you repository to the [list of players](https://github.com/miguelriemoliveir
 # Getting the position of a player
 
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20listener%20(C%2B%2B))
-we must extend the class player to have an attribute with the position of the player, and a method to get that position.
+we must extend the class player to have an attribute with the position of the player and a method to read that position.
 
 ```cpp
 #include <iostream>
