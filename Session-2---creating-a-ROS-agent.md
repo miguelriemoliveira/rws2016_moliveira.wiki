@@ -176,6 +176,6 @@ Add a my_team, hunter_team, and prey_team to the Class my_player
 
 Create a method that computes the distance and angle to each player in the hunters/preys teams.
 
-# Start hunting ... or running away?
+# Start hunting ... or fleeing?
 
 Using the information of distance and angle, make an (intelligent) decision for the next movement.
