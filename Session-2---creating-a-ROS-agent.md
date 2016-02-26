@@ -67,29 +67,26 @@ namespace rws2016_moliveira
             //Gets team name (accessor)
             string getTeamName(void) {return team;}
 
-            /**
+           /**
              * @brief Gets the pose (calls updatePose first)
              *
              * @return the transform
              */
-            tf::StampedTransform getPose(void)
+            tf::Transform getPose(void)
             {
-                int updatePose();
-                return t;
-            }
-
-            /**
-             * @brief Updates the pose of the player by listening to the transform from the map to the local reference frame
-             */
-            int updatePose(void)
-            {
+                tf::StampedTransform st; //The pose of the player
                 try{
-                    listener.lookupTransform("/map", name, ros::Time(0), t);
+                    listener.lookupTransform("/map", name, ros::Time(0), st);
                 }
                 catch (tf::TransformException ex){
                     ROS_ERROR("%s",ex.what());
                     ros::Duration(1.0).sleep();
                 }
+
+                tf::Transform t;
+                t.setOrigin(st.getOrigin());
+                t.setRotation(st.getRotation());
+                return t;
             }
 
             string name; //A public atribute
@@ -120,7 +117,7 @@ int main(int argc, char** argv)
     while (ros::ok())
     {
         //Test the get pose method                                                                                     
-        tf::StampedTransform t = my_player.getPose();
+        tf::Transform t = my_player.getPose();
         cout << "x = " << t.getOrigin().x() << " y = " << t.getOrigin().y() << endl;
 
         ros::spinOnce();
