@@ -155,16 +155,16 @@ target_link_libraries(player_moliveira_node
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B)) extend the class MyPlayer with a method called **move**, which broadcasts a transform with the new position of the player.
 
 ```cpp
- /**
-             * @brief Moves MyPlayer
-             *
-             * @param displacement the liner movement of the player, bounded by [-0.1, 1]
-             * @param turn_angle the turn angle of the player, bounded by  [-M_PI/60, M_PI/60]
-             */
-            void move(double displacement, double turn_angle)
-            {
-               // your code here ...
-            }
+/**
+ * @brief Moves MyPlayer
+ *
+ * @param displacement the liner movement of the player, bounded by [-0.1, 1]
+ * @param turn_angle the turn angle of the player, bounded by  [-M_PI/60, M_PI/60]
+ */
+ void move(double displacement, double turn_angle)
+ {
+ // your code here ...
+ }
 ```
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
