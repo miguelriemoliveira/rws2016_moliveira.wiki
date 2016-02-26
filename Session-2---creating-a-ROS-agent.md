@@ -169,14 +169,6 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
 
-Assume that at each iteration, the pose should be incremented 0.1 in x and y, and 0.01 in theta.
-
-# Subscribe to _Animal_ message 
-
-Create custom message in rws2016_msgs package (only one, you do not need to do this)
-
-Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
-
 # Hunters and Preys
 
 Add a my_team, hunter_team, and prey_team to the Class my_player
@@ -186,3 +178,9 @@ Create a method that computes the distance and angle to each player in the hunte
 # Start hunting ... or fleeing?
 
 Using the information of distance and angle, make an (intelligent) decision for the next movement.
+
+# Subscribe to _Animal_ message 
+
+Create custom message in rws2016_msgs package (only one, you do not need to do this)
+
+Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
