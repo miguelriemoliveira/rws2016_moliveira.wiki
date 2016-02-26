@@ -169,6 +169,11 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
 
+
+# Initialize teams from rosparams
+
+...
+
 # Hunters and Preys
 
 Add a my_team, hunter_team, and prey_team to the Class my_player
@@ -184,7 +189,3 @@ Using the information of distance and angle, make an (intelligent) decision for 
 Create custom message in rws2016_msgs package (only one, you do not need to do this)
 
 Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
-
-# Initialize team from rosparams
-
-...
