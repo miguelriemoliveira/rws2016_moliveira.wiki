@@ -90,7 +90,6 @@ namespace rws2016_moliveira
 
         private:
             string team;
-            tf::StampedTransform t; //The pose of the player
             tf::TransformListener listener; //gets transforms from the system
     };
 
