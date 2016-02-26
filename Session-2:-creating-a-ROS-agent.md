@@ -35,7 +35,7 @@ namespace rws2016_moliveira
                 switch (team_index)
                 {
                     case 0: 
-                        return setTeamName("green"); break;
+                        return setTeamName("red"); break;
                     case 1: 
                         return setTeamName("green"); break;
                     case 2: 
