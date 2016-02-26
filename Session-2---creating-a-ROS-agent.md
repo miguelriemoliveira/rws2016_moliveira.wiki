@@ -28,11 +28,7 @@ namespace rws2016_moliveira
         public:
 
             //Constructor with the same name as the class
-            Player(string name)
-            {
-                this->name = name;
-                ros::Duration(0.5).sleep(); //To allow the listener to hear messages
-            }
+            Player(string name) {this->name = name;}
 
             int setTeamName(int team_index = 0 /*default value*/)
             {
