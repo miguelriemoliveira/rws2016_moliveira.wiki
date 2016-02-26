@@ -9,7 +9,7 @@ Add you repository to the [list of players](https://github.com/miguelriemoliveir
 # Getting the pose of a player
 
 Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20listener%20(C%2B%2B))
-we must extend the class player to have an attribute with the pose of the player and a method to read that position.
+we must extend the class player with a method to read the pose of the player, i.e. the transform from the _/map_ to the _/moliveira_ reference frames.
 
 ```cpp
 #include <iostream>
