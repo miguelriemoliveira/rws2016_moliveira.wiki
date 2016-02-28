@@ -12,6 +12,10 @@ Miguel Oliveira
 
 https://github.com/miguelriemoliveira/rws2016_moliveira.git
 
+Luís Almeida
+
+https://github.com/Luis93A/rws2016_lalmeida.git
+
 Some one else
 
 https://github.com/another_repo
