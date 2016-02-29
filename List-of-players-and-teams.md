@@ -42,5 +42,8 @@ Tiago Simões
 
 https://github.com/tiagofsimoes/rws2016_tsimoes.git
 
+João Torrão
+
+https://github.com/torrambo/rws2016_torrao.git
 
 
