@@ -1,5 +1,3 @@
-You should add:
-
 Prasanna Kumar Routray
 
 https://github.com/pkr97/rws2016_pkumars
