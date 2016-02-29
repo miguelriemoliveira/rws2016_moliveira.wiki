@@ -33,3 +33,14 @@ https://github.com/pmdjdias/rws2016_pdias.git
 
 
 **Team blue**
+
+Rodrigo Salgueiro
+
+https://github.com/rodrigosalgueiro/rws2016_rsalgueiro.git
+
+Tiago Simões
+
+https://github.com/tiagofsimoes/rws2016_tsimoes.git
+
+
+
