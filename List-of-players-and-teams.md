@@ -4,8 +4,6 @@ Prasanna Kumar Routray
 
 https://github.com/pkr97/rws2016_pkumars
 
-For the repository url, you should go in the browser to the main page of your repository, then copy paste the window that says _https_
-
 **Team green**
 
 Miguel Oliveira
