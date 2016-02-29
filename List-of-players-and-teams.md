@@ -1,8 +1,4 @@
-Prasanna Kumar Routray
-
-https://github.com/pkr97/rws2016_pkumars
-
-**Team green**
+**Team red**
 
 Miguel Oliveira
 
@@ -34,6 +30,10 @@ https://github.com/jbga/rws2016_jalves.git
 David Silva
 
 https://github.com/Dr1T/rws2016_rws2016_dsilva.git
+
+Prasanna Kumar Routray
+
+https://github.com/pkr97/rws2016_pkumars
 
 **Team blue**
 
