@@ -16,6 +16,10 @@ Luís Almeida
 
 https://github.com/Luis93A/rws2016_lalmeida.git
 
+Mário Lopes
+
+https://github.com/marioclaudiolopes/rws2016_mlopes.git
+
 Some one else
 
 https://github.com/another_repo
