@@ -1,12 +1,12 @@
 You should add:
 
-_Your name_
+Prasanna Kumar Routray
 
-_your repository url_
+https://github.com/pkr97/rws2016_pkumars
 
 For the repository url, you should go in the browser to the main page of your repository, then copy paste the window that says _https_
 
-**Team red**
+**Team green**
 
 Miguel Oliveira
 
