@@ -31,6 +31,10 @@ Paulo Dias
 
 https://github.com/pmdjdias/rws2016_pdias.git
 
+João Alves
+
+https://github.com/jbga/rws2016_jalves.git
+
 
 **Team blue**
 
@@ -42,8 +46,5 @@ Tiago Simões
 
 https://github.com/tiagofsimoes/rws2016_tsimoes.git
 
-João Torrão
-
-https://github.com/torrambo/rws2016_torrao.git
 
 
