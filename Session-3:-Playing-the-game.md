@@ -1,1 +1,1 @@
-# Download and compile the other player's code
+# Download other player's code
