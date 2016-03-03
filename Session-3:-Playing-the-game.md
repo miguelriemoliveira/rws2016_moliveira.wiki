@@ -36,3 +36,18 @@ To compile, you know
 cd ~/catkin_ws
 catkin_make
 ``` 
+
+# Initialize teams from rosparams
+
+...
+
+
+# Start hunting ... or fleeing?
+
+Using the information of distance and angle, make an (intelligent) decision for the next movement.
+
+# Subscribe to _Animal_ message 
+
+Create custom message in rws2016_msgs package (only one, you do not need to do this)
+
+Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
