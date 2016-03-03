@@ -167,3 +167,10 @@ Adapting the example from [here](http://wiki.ros.org/tf/Tutorials/Writing%20a%20
 ```
 
 Note: use your name to define a local reference frame (e.g. _/moliveira_), and the global reference frame call it _/map_
+
+
+# Hunters and Preys
+
+Add a my_team, hunter_team, and prey_team to the Class my_player
+
+Create a method that computes the distance and angle to each player in the hunters/preys teams.
