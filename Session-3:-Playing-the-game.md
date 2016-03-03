@@ -18,14 +18,14 @@ and then just call the script
 
 ```
 cd ~/catkin_ws/src/rws2016/rws3026_moliveira
-pull_all.py clone
+./pull_all.py clone
 ``` 
 
 Will clone the reps from everyone
 
 ```
 cd ~/catkin_ws/src/rws2016/rws3026_moliveira
-pull_all.py
+./pull_all.py
 ``` 
 
 Will pull all the reps
