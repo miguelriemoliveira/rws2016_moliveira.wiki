@@ -28,7 +28,7 @@ https://github.com/Dr1T/rws2016_rws2016_dsilva.git
 
 Prasanna Kumar Routray
 
-https://github.com/pkr97/rws2016_pkumars
+https://github.com/pkr97/rws2016_pkumars.git
 
 **Team blue**
 
