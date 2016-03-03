@@ -10,5 +10,6 @@ There is a script in the repository rws2016_moliveira that does this automatical
 That means you have to git clone rws2016_moliveira mannualy
 
 ```
-
+cd ~/catkin_ws/src/rws2016
+git clone https://github.com/miguelriemoliveira/rws2016_moliveira.git
 ``` 
