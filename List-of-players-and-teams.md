@@ -12,11 +12,6 @@ Mário Lopes
 
 https://github.com/marioclaudiolopes/rws2016_mlopes.git
 
-Some one else
-
-https://github.com/another_repo
-
-
 **Team green**
 
 Paulo Dias
