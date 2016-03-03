@@ -13,3 +13,26 @@ That means you have to git clone rws2016_moliveira mannualy
 cd ~/catkin_ws/src/rws2016
 git clone https://github.com/miguelriemoliveira/rws2016_moliveira.git
 ``` 
+
+and then just call the script
+
+```
+cd ~/catkin_ws/src/rws2016/rws3026_moliveira
+pull_all.py clone
+``` 
+
+Will clone the reps from everyone
+
+```
+cd ~/catkin_ws/src/rws2016/rws3026_moliveira
+pull_all.py
+``` 
+
+Will pull all the reps
+
+To compile, you know
+
+```
+cd ~/catkin_ws
+catkin_make
+``` 
