@@ -45,6 +45,11 @@ Parameters can be written / read using the command line, can be loaded form a fi
 
 Check [http://wiki.ros.org/rosparam](http://wiki.ros.org/rosparam) for details
 
+In our case we will use the file 
+
+~/catkin_ws/src/rws2016_moliveira/referee/params.default.yaml
+
+contains all the parameters required for the game.
 
 # Start hunting ... or fleeing?
 
