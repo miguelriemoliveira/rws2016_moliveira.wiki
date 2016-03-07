@@ -49,7 +49,7 @@ In our case we will use the file
 
 ~/catkin_ws/src/rws2016_moliveira/referee/params.default.yaml
 
-contains all the parameters required for the game.
+contains all the parameters required for the game (this was created from the page ).
 
 # Start hunting ... or fleeing?
 
