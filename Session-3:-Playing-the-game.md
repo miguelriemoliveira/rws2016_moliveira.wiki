@@ -39,7 +39,11 @@ catkin_make
 
 # Initialize teams from rosparams
 
-...
+Ros parameters are variables that are shared by several ros nodes. Parameters are used mainly for initialization purposes.
+
+Parameters can be written / read using the command line, can be loaded form a file, created by a ros node, etc.
+
+Check [http://wiki.ros.org/rosparam](http://wiki.ros.org/rosparam) for details
 
 
 # Start hunting ... or fleeing?
