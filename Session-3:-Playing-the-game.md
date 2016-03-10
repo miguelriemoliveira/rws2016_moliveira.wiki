@@ -64,6 +64,19 @@ In the package.xml, you should add
 <run_depend>rws2016_libs</run_depend>
 ```
 
+and in the CMakeLists.txt
+
+```CMakeLists
+find_package(catkin REQUIRED COMPONENTS
+   roscpp
+   rospy
+   std_msgs
+   tf
+   rws2016_libs
+   rws2016_msgs
+ )      
+```
+
 # Start hunting ... or fleeing?
 
 Using the information of distance and angle, make an (intelligent) decision for the next movement.
