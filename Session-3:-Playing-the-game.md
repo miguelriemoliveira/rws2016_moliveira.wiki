@@ -57,9 +57,7 @@ Using the information of distance and angle, make an (intelligent) decision for 
 
 # Subscribe to _GameMove_ message 
 
-A custom message is created in the _rws2016_msgs_ package (you do not need to do this)
-
-The referee node will continuously publish messages of type _GameMove_ on topic _/game_move_
+A custom message is created in the _rws2016_msgs_ package called _GameMove_ (you do not need to do this)
 
 ```cpp
 Header header
@@ -68,4 +66,15 @@ float32 dog
 float32 cat
 float32 turtle
 ```
+
+Before starting the game, each player will choose an animal. This choice may be hard coded in your player node.
+
+The referee node will continuously publish messages of type _GameMove_ on topic _/game_move_, every time attributing to the four animals random values between 0 and 1.
+
+Upon receiving a _/game_move_ message (and only at this time), the player may move.
+
+Player movements have the following rules / constraints
+
+1. A player cannot turn less than -pi/60 or more than pi/60 (already coded on ).
+
 Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
