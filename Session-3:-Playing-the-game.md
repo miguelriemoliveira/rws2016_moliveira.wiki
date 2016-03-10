@@ -61,4 +61,11 @@ A custom message is created in the _rws2016_msgs_ package (you do not need to do
 
 The referee node will continuously publish messages of type _GameMove_ on topic _/game_move_
 
+```cpp
+Header header
+float32 cheetah
+float32 dog
+float32 cat
+float32 turtle
+```
 Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
