@@ -51,6 +51,19 @@ In our case we will use the file
 
 contains all the parameters required for the game (created from the [link](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/List-of-players-and-teams) on the 7th March).
 
+we will use a ros package that contains a library with a single function.
+
+The package is called rws2016_libs
+
+In the package.xml, you should add
+
+```xml
+<build_depend>rws2016_msgs</build_depend>
+<build_depend>rws2016_libs</build_depend>                                                                        
+<run_depend>rws2016_msgs</run_depend>
+<run_depend>rws2016_libs</run_depend>
+```
+
 # Start hunting ... or fleeing?
 
 Using the information of distance and angle, make an (intelligent) decision for the next movement.
