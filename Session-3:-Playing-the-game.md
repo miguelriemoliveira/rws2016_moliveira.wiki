@@ -64,7 +64,7 @@ In the package.xml, you should add
 <run_depend>rws2016_libs</run_depend>
 ```
 
-and in the CMakeLists.txt
+and in the CMakeLists.txt you should add
 
 ```CMakeLists
 find_package(catkin REQUIRED COMPONENTS
@@ -76,6 +76,34 @@ find_package(catkin REQUIRED COMPONENTS
    rws2016_msgs
  )      
 ```
+
+In the code, add the following
+
+```cpp
+#include <rws2016_libs/team_info.h>
+
+// ... Hidden ...
+
+
+int main(int argc, char** argv)
+ {
+    //initialize ROS stuff
+    ros::init(argc, argv, "player_moliveira_node");
+    ros::NodeHandle node;
+
+    // ... Hidden ...
+
+    Create lists of teamates, hunters and preys
+    vector<string> myTeam;
+    vector<string> myHunters;
+    vector<string> myPreys;
+    string myTeamId;
+    string myHuntersId;
+    string myPreysId;
+    team_info(node, myTeam, myHunters, myPreys, myTeamId, myHuntersId, myPreysId);   
+```
+
+
 
 # Start hunting ... or fleeing?
 
