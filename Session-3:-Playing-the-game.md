@@ -55,8 +55,10 @@ contains all the parameters required for the game (created from the [link](https
 
 Using the information of distance and angle, make an (intelligent) decision for the next movement.
 
-# Subscribe to _Animal_ message 
+# Subscribe to _GameMove_ message 
 
-Create custom message in rws2016_msgs package (only one, you do not need to do this)
+A custom message is created in the _rws2016_msgs_ package (you do not need to do this)
+
+The referee node will continuously publish messages of type _GameMove_ on topic _/game_move_
 
 Receive a custom message which triggers a movement and provides the _delta_ for three different profiles.
