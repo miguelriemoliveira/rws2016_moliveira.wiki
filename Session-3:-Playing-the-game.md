@@ -101,8 +101,12 @@ int main(int argc, char** argv)
     string myHuntersId;
     string myPreysId;
     team_info(node, myTeam, myHunters, myPreys, myTeamId, myHuntersId, myPreysId);   
+
+   // ... Hidden ...
+}
 ```
 
+Now we can use this to _fully_ initialize our MyPlayer class
 
 
 # Start hunting ... or fleeing?
