@@ -85,25 +85,40 @@ In the code, add the following
 // ... Hidden ...
 
 
-int main(int argc, char** argv)
- {
-    //initialize ROS stuff
-    ros::init(argc, argv, "player_moliveira_node");
-    ros::NodeHandle node;
+           /**
+               * @brief Constructor
+               *
+               * @param name player name
+               * @param team team name
+               */
+              MyPlayer(string name, string team): Player(name)
+          {
+              setTeamName(team);
+  
+              //Initialize position to 0,0,0
+              tf::Transform t;
+              t.setOrigin( tf::Vector3(0.0, 0.0, 0.0) );
+              tf::Quaternion q; q.setRPY(0, 0, 0); 
+              t.setRotation(q);
+              br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
+  
+              //Initialize teams
+              vector<string> myTeam_names;
+              vector<string> myHunters_names;
+              vector<string> myPreys_names;
+              string myTeamId;
+              string myHuntersId;
+              string myPreysId;
+  
+              ros::NodeHandle node;
+              team_info(node, myTeam_names, myHunters_names, myPreys_names, myTeamId, myHuntersId, myPreysId);
+  
+              my_team = (boost::shared_ptr<Team>) new Team(myTeamId, myTeam_names);
+              hunter_team = (boost::shared_ptr<Team>) new Team(myHuntersId, myHunters_names);
+              prey_team = (boost::shared_ptr<Team>) new Team(myPreysId, myPreys_names);                                
+  
+          }
 
-    // ... Hidden ...
-
-    Create lists of teamates, hunters and preys
-    vector<string> myTeam;
-    vector<string> myHunters;
-    vector<string> myPreys;
-    string myTeamId;
-    string myHuntersId;
-    string myPreysId;
-    team_info(node, myTeam, myHunters, myPreys, myTeamId, myHuntersId, myPreysId);   
-
-   // ... Hidden ...
-}
 ```
 
 Now we can use this to _fully_ initialize our MyPlayer class
