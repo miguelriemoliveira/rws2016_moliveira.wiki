@@ -114,7 +114,7 @@ Upon receiving a _/game_move_ message (and only at this time), the player may mo
 
 Player movements have the following rules / constraints
 
-1. A player cannot turn less than -pi/60 or more than pi/60 (already coded on [session 2](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Session-2:-creating-a-ROS-agent)).
+1. A player cannot turn less than -pi/30 or more than pi/30 (already coded on [session 2](https://github.com/miguelriemoliveira/rws2016_moliveira/wiki/Session-2:-creating-a-ROS-agent)).
 
 2. A player cannot displace more that the value of his chosen animal (to be implemented)
 
