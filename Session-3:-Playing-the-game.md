@@ -82,10 +82,26 @@ In the code, add the following
 ```cpp
 #include <rws2016_libs/team_info.h>
 
-// ... Hidden ...
-
-
-           /**
+    /**
+       * @brief MyPlayer extends class Player, i.e., there are additional things I can do with MyPlayer and not with an  y Player, e.g., to order a movement.
+       */                                                                                                              
+      class MyPlayer: public Player
+      {
+          public: 
+  
+              /**
+               * @brief The transform publisher object
+               */
+              tf::TransformBroadcaster br;
+  
+              /**
+               * @brief The teams
+               */
+              boost::shared_ptr<Team> my_team;
+              boost::shared_ptr<Team> hunter_team;
+              boost::shared_ptr<Team> prey_team;
+  
+              /**
                * @brief Constructor
                *
                * @param name player name
@@ -95,13 +111,6 @@ In the code, add the following
           {
               setTeamName(team);
   
-              //Initialize position to 0,0,0
-              tf::Transform t;
-              t.setOrigin( tf::Vector3(0.0, 0.0, 0.0) );
-              tf::Quaternion q; q.setRPY(0, 0, 0); 
-              t.setRotation(q);
-              br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
-  
               //Initialize teams
               vector<string> myTeam_names;
               vector<string> myHunters_names;
@@ -109,15 +118,24 @@ In the code, add the following
               string myTeamId;
               string myHuntersId;
               string myPreysId;
-  
-              ros::NodeHandle node;
+           ros::NodeHandle node;
               team_info(node, myTeam_names, myHunters_names, myPreys_names, myTeamId, myHuntersId, myPreysId);
   
               my_team = (boost::shared_ptr<Team>) new Team(myTeamId, myTeam_names);
               hunter_team = (boost::shared_ptr<Team>) new Team(myHuntersId, myHunters_names);
-              prey_team = (boost::shared_ptr<Team>) new Team(myPreysId, myPreys_names);                                
+              prey_team = (boost::shared_ptr<Team>) new Team(myPreysId, myPreys_names);
   
+              //Initialize position according to team
+              tf::Transform t;
+              srand((unsigned)time(NULL)); // To start the player in a random location
+              double X=((((double)rand()/(double)RAND_MAX) ) * 2 -1) * 5 ;
+              double Y=((((double)rand()/(double)RAND_MAX) ) * 2 -1) * 5 ;
+              t.setOrigin( tf::Vector3(X, Y, 0.0) );
+              tf::Quaternion q; q.setRPY(0, 0, 0);
+              t.setRotation(q);
+              br.sendTransform(tf::StampedTransform(t, ros::Time::now(), "/map", name));
           }
+
 
 ```
 
