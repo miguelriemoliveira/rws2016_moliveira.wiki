@@ -37,6 +37,21 @@ cd ~/catkin_ws
 catkin_make
 ``` 
 
+# Change your node name
+
+This is important because we will use a function that looks into the name. Before it was like this
+
+```
+ros::init(argc, argv, "player_moliveira_node");
+```
+
+and now it should be
+
+```
+ros::init(argc, argv, "moliveira");
+```
+
+
 # Initialize teams from rosparams
 
 Ros parameters are variables that are shared by several ros nodes. Parameters are used mainly for initialization purposes.
